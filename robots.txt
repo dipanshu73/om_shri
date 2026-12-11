@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omshreetravels.co.in/sitemap.xml
