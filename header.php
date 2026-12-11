@@ -106,7 +106,7 @@ $siteUrl = "https://omshreetravels.co.in/";
 
 			<div class="header-cta">
 				<a href="tel:7409583946" class="theme-btn small">
-					<i class="bi bi-telephone-fill"></i> Call For Now
+					<i class="bi bi-telephone-fill"></i> Call For
 				</a>
 			</div>
 
